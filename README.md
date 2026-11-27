@@ -13,9 +13,9 @@
 
 
 ### 📜 Certificados:
- Redes de Computadores<br>
- Programador Web Java<br>
- Fundamentos AWS
+ Redes de Computadores - ETE PIMR<br>
+ Programador Web Java - SENAC/PROAPROFISSAO<br>
+ Fundamentos AWS - Escola da Nuvem
  
 [<img align="right" src="https://tryhackme-badges.s3.amazonaws.com/str4is.png" alt="Your Image Badge" />](https://tryhackme.com/p/str4is)
 
